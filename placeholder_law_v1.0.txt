@@ -1,0 +1,43 @@
+{
+  "title": "The Placeholder Law — Canonical Form v1.0 (Structural Reading)",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "upload_type": "publication",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Macachor, Christopher",
+      "affiliation": "Macachor Scalar Research",
+      "orcid": "0009-0008-0100-2856"
+    }
+  ],
+  "description": "Canonical locked form of the Placeholder Law (Statute XXV), structural reading adopted. The invariant is the precedence relation between sign and referent, not any particular referent; no level is exempt, including the law's own. Contains formal clauses PL-1 through PL-8 and the weld-detection operational test PL-6.1, scope conditions (excludes co-constituted eigenforms as out of scope, not violated), reflexivity check (self-consistent, no self-exemption), and the registration protocol (single newline rule: canonical file stored with no trailing newline and hashed byte-for-byte as stored; hash computed in the environment holding the file, never supplied from memory — a memory-supplied hash is interference recorded as R per PL-4; verification step requires a second sha256sum pass with byte-identical result before registration). Supersedes no wording changes to the law itself; this version locks the canonical statement for hash registration. SHA-256 of the canonical text is inserted into Section III at lock time and recorded with the observer record timestamp. Companion records: The Placeholder Law — An Operational Test (DOI 10.5281/zenodo.25087288), which applies the law unchanged to one numerical case; Einstein as Cartographer of Narrative (DOI 10.5281/zenodo.25079672).",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25087288",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.25079672",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.25647005",
+      "relation": "isReferencedBy",
+      "resource_type": "publication-article"
+    }
+  ],
+  "keywords": [
+    "placeholder law",
+    "representational substitution",
+    "structural welds",
+    "territory correspondence",
+    "operational test",
+    "invariant",
+    "epistemology",
+    "Macachor Research Corpus"
+  ]
+}
