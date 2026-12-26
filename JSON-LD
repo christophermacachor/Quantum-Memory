@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://doi.org/10.5281/zenodo.25647005",
+  "name": "Worked Adjudications — Appendix A",
+  "headline": "Worked Adjudications — Appendix A: Three Claims, One Stack, Three Verdicts",
+  "description": "First version of the worked adjudications executed through the territory-first correspondence stack. Adjudication No. 1 (GPS Clock Drift, REFRAMED), No. 2 (Dark Matter, HELD), and No. 3 (Higgs Mechanism, single verdict). Superseded by v2.0.0, which revises No. 3 to a split verdict and adds Adjudication No. 4 (Density Differentiation v3).",
+  "version": "1.0.0",
+  "url": "https://doi.org/10.5281/zenodo.25647005",
+  "sameAs": "https://doi.org/10.5281/zenodo.25647004",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25647005"
+  },
+  "datePublished": "2026-12-26",
+  "inLanguage": "en",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "author": {
+    "@type": "Person",
+    "name": "Christopher Macachor",
+    "givenName": "Christopher",
+    "familyName": "Macachor",
+    "identifier": "https://orcid.org/0009-0008-0100-2856",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Macachor Scalar Research"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo",
+    "identifier": "https://about.zenodo.org/"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Territory-First Sovereign Gates — Complete Deterministic Stack",
+    "identifier": "https://doi.org/10.5281/zenodo.25646251"
+  },
+  "citation": [
+    "https://doi.org/10.5281/zenodo.25646251",
+    "https://doi.org/10.5281/zenodo.25646113"
+  ],
+  "isPreviousVersionOf": {
+    "@type": "ScholarlyArticle",
+    "identifier": "https://doi.org/10.5281/zenodo.25652782",
+    "name": "Worked Adjudications — Appendix A"
+  },
+  "creativeWorkStatus": "Published",
+  "isAccessibleForFree": true
+}
